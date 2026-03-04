@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="euc-kr"?>
+<XML>
+	<CMD id="1" name="help" usage="/help or /help [명령어]" help="명령어들의 도움말을 보여줍니다.">
+	  <ALIAS name="h"/>
+	  <ALIAS name="도움"/>
+	  <ALIAS name="ㅗ"/>
+	</CMD>
+	
+	<CMD id="2" name="귓말" usage="/귓말 [아이디] [메시지]" help="귓속말을 보냅니다.">
+	  <ALIAS name="whisper"/>
+	  <ALIAS name="w"/>
+	  <ALIAS name="ㅈ"/>
+	</CMD>
+
+	<CMD id="3" name="112" usage="/112" help="채팅내용을 신고합니다.">
+	  <ALIAS name="신고"/>
+	</CMD>
+
+	<CMD id="4" name="친구" usage="/친구 [명령어] [세부항목]" help="친구목록을 관리합니다">
+	</CMD>
+
+	<CMD id="5" name="클랜" usage="/클랜 [명령어] [세부항목]" help="클랜을 관리합니다">
+	</CMD>
+
+	<CMD id="6" name="따라가기" usage="/따라가기 [이름]" help="지정한 상대가 위치한 게임에 참가합니다.">
+	</CMD>
+
+	<CMD id="7" name="qj" usage="/qj" help="아무 방이나 바로 들어갑니다.">
+	  <ALIAS name="바로게임하기"/>
+	  <ALIAS name="버"/>
+	  <ALIAS name="바"/>
+	</CMD>
+
+	<CMD id="8" name="도발" usage="/도발" help="도발합니다.">
+	  <ALIAS name="provoke"/>
+	</CMD>
+
+	<CMD id="9" name="인사" usage="/인사" help="인사합니다.">
+	  <ALIAS name="bow"/>
+	</CMD>
+
+	<CMD id="10" name="손흔들기" usage="/손흔들기" help="손을 흔듭니다.">
+	  <ALIAS name="wave"/>
+	</CMD>
+
+	<CMD id="11" name="웃기" usage="/웃기" help="웃습니다.">
+	  <ALIAS name="laugh"/>
+	</CMD>
+
+	<CMD id="12" name="울기" usage="/울기" help="웁니다.">
+	  <ALIAS name="cry"/>
+	</CMD>
+
+	<CMD id="13" name="춤" usage="/춤" help="춤을 춥니다.">
+	  <ALIAS name="dance"/>
+	</CMD>
+
+	<CMD id="14" name="매크로" usage="/매크로" help="매크로 등록">
+	  <ALIAS name="macro"/>
+	</CMD>
+
+	<CMD id="15" name="자살" usage="/자살" help="자살합니다.">
+	</CMD>
+
+	<CMD id="16" name="투표" usage="/투표" help="투표를제안합니다.">
+	  <ALIAS name="callvote"/>
+	</CMD>
+
+	<CMD id="17" name="찬성" usage="/찬성" help="찬성합니다.">
+	  <ALIAS name="yes"/>
+	</CMD>
+
+	<CMD id="18" name="반대" usage="/반대" help="반대합니다.">
+	  <ALIAS name="no"/>
+	</CMD>
+
+	<CMD id="19" name="추방" usage="/추방" help="플레이어 추방을 제안합니다.">
+	  <ALIAS name="강퇴"/>
+	  <ALIAS name="kick"/>
+	</CMD>
+
+	<CMD id="20" name="채팅개설" usage="/채팅개설 [방이름]" help="채팅방을 개설합니다.">
+	</CMD>
+
+	<CMD id="21" name="채팅참가" usage="/채팅참가 [방이름]" help="채팅방에 들어갑니다.">
+	</CMD>
+
+	<CMD id="22" name="채팅탈퇴" usage="/채팅탈퇴 [방이름]" help="채팅방에 들어갑니다.">
+	</CMD>
+
+	<CMD id="23" name="채팅선택" usage="/채팅선택 [방이름]" help="채팅방을 선택합니다.">
+	</CMD>
+
+	<CMD id="24" name="채팅초대" usage="/채팅초대 [이름]" help="채팅방에 초대합니다.">
+	</CMD>
+
+	<CMD id="25" name="채팅수락" usage="/채팅수락" help="채팅방 초대를 수락합니다.">
+	</CMD>
+
+	<CMD id="26" name="채팅" usage="채팅 [메시지]" help="채팅을 합니다.">
+	</CMD>
+
+
+	
+</XML>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="euc-kr"?>
+<XML>
+	<SERVER0>
+		<IP>222.111.150.82</IP>
+		<PORT>6000</PORT>
+		<NAME>GunZ Server 1</NAME>
+	</SERVER0>
+	<SERVER1>
+		<IP>222.111.150.83</IP>
+		<PORT>6000</PORT>
+		<NAME>GunZ Server 2</NAME>
+	</SERVER1>
+	<SERVER2>
+		<IP>222.111.150.84</IP>
+		<PORT>6000</PORT>
+		<NAME>GunZ Server 3</NAME>
+	</SERVER2>
+	<SERVER3>
+		<IP>222.111.150.85</IP>
+		<PORT>6000</PORT>
+		<NAME>GunZ Server 4</NAME>
+	</SERVER3>
+	
+	<SKIN>Default</SKIN>
+	
+	<LANG>eng</LANG>
+	
+	<DEFFONT>Arial</DEFFONT>
+	
+	<IME>false</IME>
+</XML>

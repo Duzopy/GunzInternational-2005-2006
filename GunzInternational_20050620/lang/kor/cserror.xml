@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="euc-kr" ?>
+<XML>
+<!-- 에러 메시지. -->
+	<MESSAGE cid="100">Communicator has not UID. This Communicator must be initialized by Master-Controller.</MESSAGE>
+	<MESSAGE cid="101">Communicator has not UID space to allocate your UID.</MESSAGE>
+	<MESSAGE cid="110">Communicator tries to connect to Invalid direct connection.</MESSAGE>
+	<MESSAGE cid="200">Command has a invalid receiver UID. If you did not connect to any server and set default receiver, you must do it first.</MESSAGE>
+	<MESSAGE cid="300">Zone-Server is not connected to Master-Controller.</MESSAGE>
+	<MESSAGE cid="301">Zone-Server tries to invalid Master-Controller.</MESSAGE>
+	<MESSAGE cid="1000">Invalid object UID.</MESSAGE>
+	<!--
+	<MESSAGE cid="1001"></MESSAGE>
+	-->
+	
+	<MESSAGE cid="2000">Map file open error.</MESSAGE>
+	
+<!-- 접속, 로그인 관련 -->
+	<MESSAGE cid="10000">비밀번호를 잘못 입력하셨습니다. 대소문자를 확인해 보세요.</MESSAGE>
+	<MESSAGE cid="10001">이미 같은 아이디가 접속중입니다.</MESSAGE>
+	<MESSAGE cid="10002">서버와 버전이 맞지 않습니다.</MESSAGE>
+	<MESSAGE cid="10003">인원이 너무 많아 들어갈 수 없습니다.</MESSAGE>
+	<MESSAGE cid="10004">건즈온라인에 접속할 수 없는 아이디입니다.</MESSAGE>
+	
+<!-- 캐릭터 관리 관련 -->
+	<MESSAGE cid="10100">캐릭터 이름이 이미 존재합니다.</MESSAGE>
+	<MESSAGE cid="10101">사용할 수 없는 문자가 있습니다.</MESSAGE>
+	<MESSAGE cid="10102">이름이 너무 짧습니다.</MESSAGE>
+	<MESSAGE cid="10103">이름이 너무 깁니다.</MESSAGE>
+	<MESSAGE cid="10104">캐릭터 이름을 입력하셔야 합니다.</MESSAGE>
+	<MESSAGE cid="10110">존재하지 않는 캐릭터 이름입니다.</MESSAGE>
+	<MESSAGE cid="10111">캐릭터를 삭제할 수 없습니다. 클랜에 가입되었거나 캐쉬아이템이 있으면 삭제할 수 없습니다.</MESSAGE>
+	
+<!-- 아이템 관련 -->
+	<MESSAGE cid="20001">바운티가 부족합니다.</MESSAGE>
+	<MESSAGE cid="20002">해당 아이템을 구입할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="20003">해당 아이템을 장비할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="20004">해당 아이템을 벗을 수 없습니다.</MESSAGE>	
+	<MESSAGE cid="20005">해당 아이템을 팔 수 없습니다.</MESSAGE>
+	<MESSAGE cid="20006">장착한 아이템은 팔 수 없습니다.</MESSAGE>
+	<MESSAGE cid="20007">해당 아이템이 없습니다.</MESSAGE>
+	<MESSAGE cid="20008">갖고 있는 아이템이 너무 많습니다.</MESSAGE>
+	<MESSAGE cid="20009">선택한 아이템이 없습니다.</MESSAGE>
+	<MESSAGE cid="20010">중량 초과입니다.</MESSAGE>
+	<MESSAGE cid="20011">당신의 레벨에서 사용할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="20012">무기 슬롯에 같은 아이템은 착용할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="20013">무게때문에 벗을 수 없습니다.</MESSAGE>
+	<MESSAGE cid="20014">캐쉬 아이템을 상점에서 팔 수 없습니다.</MESSAGE>
+	<MESSAGE cid="20015">성별이 맞지않아 아이템을 가져올 수 없습니다.</MESSAGE>
+	<MESSAGE cid="20016">레벨에 맞지않아 아이템을 장착할 수 없습니다. 그래도 가져오시겠습니까?.</MESSAGE>
+	<MESSAGE cid="20017">중앙은행에 넣을 수 없습니다.</MESSAGE>
+	<MESSAGE cid="20018">캐쉬아이템만 중앙은행에 넣을 수 있습니다.</MESSAGE>
+	<MESSAGE cid="20019">레벨다운으로 아이템이 벗겨졌습니다.</MESSAGE>
+	
+	<MESSAGE cid="30000">방에 들어갈 수 없습니다.</MESSAGE>
+	<MESSAGE cid="30001">인원이 꽉찼습니다.</MESSAGE>
+	<MESSAGE cid="30002">비밀번호가 틀렸습니다.</MESSAGE>
+	<MESSAGE cid="30003">당신의 레벨이 맞지 않아 참가할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="30004">난입할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="30005">입장이 금지되었습니다.</MESSAGE>
+	<MESSAGE cid="30006">존재하지 않는 스테이지입니다.</MESSAGE>
+	<MESSAGE cid="30007">스테이지가 이미 존재합니다.</MESSAGE>
+	<MESSAGE cid="30008">방을 만들 수 없습니다.</MESSAGE>
+	<MESSAGE cid="30009">들어갈 수 있는 방이 없습니다.</MESSAGE>
+	
+	<MESSAGE cid="30020">채널에 들어갈 수 없습니다.</MESSAGE>
+	<MESSAGE cid="30021">인원이 꽉찼습니다.</MESSAGE>
+	<MESSAGE cid="30022">당신의 레벨이 맞지 않아 들어갈 수 없습니다.</MESSAGE>
+	<MESSAGE cid="30023">갖고있는 캐릭터중 레벨이 21이상인 캐릭터가 있으면 입문, 초보채널에 들어갈 수 없습니다.</MESSAGE>
+	
+	<MESSAGE cid="30026">대상이 없습니다.</MESSAGE>
+	
+<!-- 클랜 관련. -->
+	<MESSAGE cid="30030">클랜을 만들 수 없습니다.</MESSAGE>
+	<MESSAGE cid="30031">클랜을 폐쇄할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="30032">클랜이 이미 존재합니다.</MESSAGE>
+	<MESSAGE cid="30033">클랜생성멤버가 부족합니다.</MESSAGE>
+	<MESSAGE cid="30034">클랜생성멤버가 이미 다른 클랜에 가입되어 있습니다.</MESSAGE>
+	<MESSAGE cid="30035">클랜생성멤버가 로비에 없습니다.</MESSAGE>
+	<MESSAGE cid="30036">클랜이름이 잘못되었습니다.</MESSAGE>
+	<MESSAGE cid="30037">클랜마스터가 아닙니다.</MESSAGE>
+	<MESSAGE cid="30038">클랜마스터나 운영자가 아닙니다.</MESSAGE>
+	<MESSAGE cid="30039">가입자가 이미 다른 클랜에 가입되어 있습니다.</MESSAGE>
+	<MESSAGE cid="30040">가입처리되지 않았습니다.</MESSAGE>
+	<MESSAGE cid="30041">이미 클랜에 가입되어 있습니다.</MESSAGE>
+	<MESSAGE cid="30042">가입자가 로비에 없습니다.</MESSAGE>
+	<MESSAGE cid="30043">클랜에 가입되어 있지 않습니다.</MESSAGE>
+	<MESSAGE cid="30044">클랜에서 탈퇴할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="30045">더이상 클랜원을 추가할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="30046">대상이 접속해있지 않습니다.</MESSAGE>
+	<MESSAGE cid="30047">같은 클랜이 아닙니다.</MESSAGE>
+	<MESSAGE cid="30048">권한을 변경할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="30049">해당 클랜원이 없습니다.</MESSAGE>
+	<MESSAGE cid="30050">클랜을 생성하는데 필요한 바운티(1000BP)가 부족합니다.</MESSAGE>
+	<MESSAGE cid="30051">10레벨 이상만 클랜을 생성할 수 있습니다.</MESSAGE>
+	
+<!-- 래더관련. -->
+	<MESSAGE cid="30070">클랜전을 신청할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="30071">팀 멤버가 다릅니다.</MESSAGE>
+	<MESSAGE cid="30072">팀 멤버가 없습니다.</MESSAGE>
+	<MESSAGE cid="30073">팀게임에 신청할 수 없는 멤버가 있습니다.</MESSAGE>
+	
+<!-- 클랜전 관련. -->
+	<MESSAGE cid="30080">같은 클랜원이 아닙니다.</MESSAGE>
+	<MESSAGE cid="30081">멤버가 없습니다.</MESSAGE>
+	<MESSAGE cid="30082">클랜전에 신청할 수 없는 상태의 멤버가 있습니다.</MESSAGE>
+	
+<!-- 클라이언트 관련. -->
+	<MESSAGE cid="30103">아직 지원하지 않습니다.</MESSAGE>
+	<MESSAGE cid="30104">오타가 있거나 올바른 표현이 아닙니다.</MESSAGE>
+	<MESSAGE cid="30105">같은 대화 내용을 3번 이상 연속해서 쓸 수 없습니다.</MESSAGE>
+	<MESSAGE cid="30106">1분간 채팅을 금지합니다.</MESSAGE>
+	
+	
+	<MESSAGE cid="90000">서버에 연결할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="90002">서버와 연결이 끊어졌습니다.</MESSAGE>
+	
+<!-- 메세지 관련. -->
+	<MESSAGE cid="100000">클랜에 가입되었습니다.</MESSAGE>
+	<MESSAGE cid="100001">클랜이 생성되었습니다.</MESSAGE>
+	
+	
+<!-- 따라가기 관련. -->
+	<MESSAGE cid="110000">들어갈수 없습니다.</MESSAGE>
+	
+<!-- 투표관련. -->
+	<MESSAGE cid="120000">투표를 신청할수 없습니다.</MESSAGE>	
+</XML>

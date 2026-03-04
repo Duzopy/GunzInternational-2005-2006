@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XML xmlns="http://tempuri.org/LcatorList.xml" id="LocatorList">
+<LOCATOR id="1" IP="218.145.160.134" />
+<LOCATOR id="2" IP="218.145.160.135" />
+<LOCATOR id="3" IP="218.145.160.136" />
+</XML>

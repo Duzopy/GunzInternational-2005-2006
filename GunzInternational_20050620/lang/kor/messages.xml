@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="euc-kr" ?>
+<XML>
+
+<!-- 클라이언트 에러메시지 관련 -->
+	<MESSAGE cid="500">알림</MESSAGE>
+	<MESSAGE cid="501">건즈를 실행시키기 위해서는 넷마블 건즈 홈페이지에 로그인하시고 서버 리스트에서 들어가고 싶은 서버를 선택해주세요.</MESSAGE>
+
+<!-- 클라이언트 인터페이스 관련 -->
+	<MESSAGE cid="1000">1분후에 신고가능합니다.</MESSAGE>
+	<MESSAGE cid="1001">채팅내용을 신고하였습니다.</MESSAGE>
+	<MESSAGE cid="1002">채팅할 수 없는 권한입니다.</MESSAGE>
+	<MESSAGE cid="1003">$1글자이상 글을 적어야 합니다.</MESSAGE>
+	<MESSAGE cid="1004">명령어 문법이 틀렸습니다.</MESSAGE>
+	<MESSAGE cid="1005">명령어 문법이 틀렸습니다.</MESSAGE>
+	<MESSAGE cid="1006">로비에서만 실행가능합니다.</MESSAGE>
+	<MESSAGE cid="1007">대기방에서만 실행가능합니다.</MESSAGE>
+	<MESSAGE cid="1008">게임에서만 실행가능합니다.</MESSAGE>
+	<MESSAGE cid="1009">취소되었습니다.</MESSAGE>
+	<MESSAGE cid="1010">명령어를 사용할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="1011">스크린샷이 내문서$1 로 저장되었습니다.</MESSAGE>
+	<MESSAGE cid="1012">스크린샷 저장이 실패하였습니다.</MESSAGE>
+	<MESSAGE cid="1013">녹화가 시작되었습니다.</MESSAGE>
+	<MESSAGE cid="1014">녹화가 내문서$1 로 저장되었습니다.</MESSAGE>
+	<MESSAGE cid="1015">녹화 저장이 실패하였습니다.</MESSAGE>
+	<MESSAGE cid="1016">'%s' 님의 강제퇴장에 대한 투표가 시작되었습니다.</MESSAGE>
+	<MESSAGE cid="1017"> 투표에 참여하시려면 찬성 = 'Y'   , 반대 = 'N'</MESSAGE>
+	<MESSAGE cid="1018">추방투표의 대상을 선택하세요</MESSAGE>
+	<MESSAGE cid="1019">[ESC] 취소</MESSAGE>
+	<MESSAGE cid="1020">투표가 가결되었습니다.</MESSAGE>
+	<MESSAGE cid="1021">투표가 부결되었습니다.</MESSAGE>
+	<MESSAGE cid="1022">투표설정이 되어있지 않습니다.</MESSAGE>
+	<MESSAGE cid="1023">'$1' 에 대한 투표가 시작되었습니다.</MESSAGE>
+	<!-- 추가부분 11. 15. -->
+	<MESSAGE cid="1024">상대팀찾는중 $1</MESSAGE>
+	
+	<MESSAGE cid="1025">투표대상인 플레이어가 게임에서 나갔습니다.</MESSAGE>
+
+	<MESSAGE cid="1105">$1님께서 $2님과 함께 '$3'클랜을 결성하려고 합니다. 동의하십니까?</MESSAGE>
+	<MESSAGE cid="1106">$1님께서 클랜 결성을 거절하였습니다.</MESSAGE>
+	<MESSAGE cid="1107">클랜이 생성되었습니다.</MESSAGE>
+	<MESSAGE cid="1108">클랜이 폐쇄되었습니다. 클랜은 돌아오는 오전 7시에 완전히 폐쇄됩니다.</MESSAGE>
+	<MESSAGE cid="1109">클랜마스터만 실행할 수 있습니다.</MESSAGE>
+	<MESSAGE cid="1110">클랜마스터와 클랜운영자만 실행할 수 있습니다.</MESSAGE>
+	<MESSAGE cid="1111">이미 클랜에 가입되어 있습니다.</MESSAGE>
+	<MESSAGE cid="1112">클랜에 가입되어 있지 않습니다.</MESSAGE>
+	<MESSAGE cid="1113">'$1' 클랜 가입을 동의하십니까?</MESSAGE>
+	<MESSAGE cid="1114">가입자가 거절하였습니다.</MESSAGE>
+	<MESSAGE cid="1115">클랜에 가입되었습니다.</MESSAGE>
+	<MESSAGE cid="1116">클랜에서 탈퇴되었습니다.</MESSAGE>
+	<MESSAGE cid="1117">클랜마스터는 클랜에서 탈퇴할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="1118">클랜에 가입되어 있으면 삭제할 수 없습니다. 클랜에서 탈퇴해주십시오.</MESSAGE>
+	<MESSAGE cid="1119">권한이 변경되었습니다.</MESSAGE>
+	<MESSAGE cid="1120">탈퇴시켰습니다.</MESSAGE>
+	<MESSAGE cid="1121">클랜을 생성하기 위해서는 $1명의 클랜생성멤버를 선택하셔야 합니다.</MESSAGE>
+	<MESSAGE cid="1122">정말로 클랜을 폐쇄시키겠습니까?</MESSAGE>
+	<MESSAGE cid="1123">정말로 클랜에서 탈퇴하시겠습니까?</MESSAGE>
+	<MESSAGE cid="1124">클랜이름이 다릅니다.</MESSAGE>
+	<MESSAGE cid="1125">클랜원 '$1'님께서 접속하였습니다.</MESSAGE>
+
+	<MESSAGE cid="1200">캐쉬아이템을 장비하고있어 삭제할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="1201">캐릭터가 삭제되었습니다.</MESSAGE>
+
+	<MESSAGE cid="1202">$1초 뒤에 이전 해상도로 복귀 됩니다.</MESSAGE>
+
+<!-- 로비 UI -->
+	<MESSAGE cid="1301">클랜마스터 : $1, $2명 접속중</MESSAGE>
+	<MESSAGE cid="1302">%d명 대기중</MESSAGE>
+	<MESSAGE cid="1303">클랜에 가입되어있지 않습니다</MESSAGE>
+	<!-- 추가된 부분 11.13 -->
+	<MESSAGE cid="1304">레벨제한을 원치 않으시면 자유채널을 이용해 주시기 바랍니다.</MESSAGE>
+	<MESSAGE cid="1305">리그게임은 채널에 상관없이 모든사용자들과 겨루게 됩니다.</MESSAGE>
+	<MESSAGE cid="1306">$1님을 채팅방으로 초대합니다.</MESSAGE>	
+	<MESSAGE cid="1307">$1님이 채팅방 $2로 초대하셨습니다.</MESSAGE>
+	<MESSAGE cid="1308">채팅방 '$1'에 '$2'님이 입장하셨습니다.</MESSAGE>
+	<MESSAGE cid="1309">채팅방 '$1'에서 '$2'님이 퇴장하셨습니다.</MESSAGE>
+	<MESSAGE cid="1310">채팅방 '$1'로 전환합니다.</MESSAGE>
+	<!--
+	<MESSAGE cid="1311">'$1' 님이 채팅방 '$2'로 초대하셨습니다.</MESSAGE>
+	-->
+	<MESSAGE cid="1312">채팅방($1) $2 : $3</MESSAGE>
+	<!--
+	<MESSAGE cid="1313">귓속말($1) : $2</MESSAGE>
+	-->
+	<!-- 추가된 부분 11.15 -->
+	<MESSAGE cid="1313">채팅방 개설 요청중...</MESSAGE>
+	<MESSAGE cid="1314">채팅방 참가 요청중...</MESSAGE>
+	<MESSAGE cid="1315">채팅방에서 탈퇴합니다.</MESSAGE>
+	<MESSAGE cid="1316">채팅방을 선택합니다.</MESSAGE>
+	<MESSAGE cid="1317">당신은 채널 '$1'에 입장했습니다.</MESSAGE>
+	
+
+	<MESSAGE cid="1400">동의대기</MESSAGE>
+	<MESSAGE cid="1401">같이 게임할 플레이어가 동의할 동안 기다려주십시오.</MESSAGE>
+	<MESSAGE cid="1402">$1님께서 팀게임에 초대하셨습니다. 동의하십니까?</MESSAGE>
+	<MESSAGE cid="1403">$1님께서 거절하였습니다.</MESSAGE>
+	<MESSAGE cid="1404">$1님께서 취소하였습니다.</MESSAGE>
+	<MESSAGE cid="1405">취소되었습니다.</MESSAGE>
+	<MESSAGE cid="1406">적절한 사람수를 택해야합니다.</MESSAGE>
+
+	<MESSAGE cid="1420">$1님께서 클랜전에 초대하셨습니다. 동의하십니까?</MESSAGE>
+	
+<!-- 클랜전 -->	
+	<MESSAGE cid="1510">'$1' 클랜이 '$2' 클랜에게 승리하여 $3연승으로 기세를 올리고 있습니다.</MESSAGE>
+	<MESSAGE cid="1511">'$1' 클랜이 '$2' 클랜에게 승리하여 $3연승째 행진중입니다.</MESSAGE>
+	<MESSAGE cid="1512">'$1' 클랜이 '$2' 클랜에게 승리하여 거침없이 $3연승을 달리고 있습니다.</MESSAGE>
+	<MESSAGE cid="1513">'$1' 클랜이 '$2' 클랜에게 승리하여 대망의 $3연승에 성공하였습니다.</MESSAGE>
+	<MESSAGE cid="1514">'$1' 클랜이 '$2' 클랜에게 승리하여 $3연승을 이어가고 있습니다.</MESSAGE>
+	<MESSAGE cid="1515">'$1' 클랜이 '$2' 클랜의 $3연승을 저지하였습니다.</MESSAGE>
+	
+<!-- 로딩 메시지 -->
+	<MESSAGE cid="1600">■ 대쉬 (조작:←←또는↑↑또는→→또는↓↓)</MESSAGE>
+	<MESSAGE cid="1601">일반 상태보다 빠르게 이동합니다.</MESSAGE>
+	<MESSAGE cid="1602">공중에 있는 상태에서도 입력이 가능합니다.(근접무기 필수)</MESSAGE>
+	<MESSAGE cid="1603">■ 완전 방어 (조작:장검류 장비시 마우스 좌,우버튼 동시입력)</MESSAGE>
+	<MESSAGE cid="1604">방어 중에는 날아오는 총알과 칼 모두를 완전히 막아냅니다.</MESSAGE>
+	<MESSAGE cid="1605">하단 방어는 불가.</MESSAGE>
+	<MESSAGE cid="1606">■ 근접무기 특수공격 (조작:근접무기 장착시 마우스 우버튼 클릭)</MESSAGE>
+	<MESSAGE cid="1607">장검의 경우 상대를 쳐서 공중으로 띄우며 단검의 경우에는</MESSAGE>
+	<MESSAGE cid="1608">상대를 밀어서 그 충격으로 공중에 뜨게 만듭니다.</MESSAGE>
+	<MESSAGE cid="1609">■ 낙법 (조작:몸이 떠올려졌을때 점프키)</MESSAGE>
+	<MESSAGE cid="1610">낙법에 성공하면 추락 이후 누워서 움직이지 못하여</MESSAGE>
+	<MESSAGE cid="1611">추가 데미지를 입을수 있는 위험을 줄입니다.</MESSAGE>
+	<MESSAGE cid="1612">■ 텀블링 (조작:원거리 무기 장비시 이동키 2회 입력)</MESSAGE>
+	<MESSAGE cid="1613">몸을 날려서 적의 공격을 피할수 있을뿐 아니라</MESSAGE>
+	<MESSAGE cid="1614">텀블링 도중 사격이 가능해집니다.</MESSAGE>
+	<MESSAGE cid="1615">■ 매달리기 (조작:근접무기 장착시 공중에서 마우스 우버튼 클릭)</MESSAGE>
+	<MESSAGE cid="1616">근접무기를 장착한 상태에서 공중에서 마우스 우버튼을 클릭하면</MESSAGE>
+	<MESSAGE cid="1617">근접무기를 이용하여 벽에 매달릴수 있습니다.</MESSAGE>
+	<MESSAGE cid="1618">■ 벽점프 (조작:벽에 근접하여 점프키)</MESSAGE>
+	<MESSAGE cid="1619">벽에 아주 근접해 있을때 점프기를 입력하면</MESSAGE>
+	<MESSAGE cid="1620">벽을 도움닫기 하여 재도약하게 됩니다.</MESSAGE>
+	<MESSAGE cid="1621">■ 벽달리기 (조작:벽을 비스듬히 향하여 달리다가 점프키)</MESSAGE>
+	<MESSAGE cid="1622">벽을 보고 벽과 살짝 비스듬히 달리다가 점프키를 입력하면</MESSAGE>
+	<MESSAGE cid="1623">캐릭터는 자동으로 벽을 달려갑니다.</MESSAGE>
+	<MESSAGE cid="1624">■ 벽 올라가기 (조작:벽을 마주보고 이동중 벽에 근접하여 점프키)</MESSAGE>
+	<MESSAGE cid="1625">정면에 위치한 벽을 달려서 올라갑니다.</MESSAGE>
+	<MESSAGE cid="1626">벽에 매우 근접한 상태가 아니라면 오동작 될것입니다.</MESSAGE>
+
+<!-- 캐릭터 정보 표시 -->
+	<MESSAGE cid="1700">[캐릭터 정보]=======================</MESSAGE>
+	<MESSAGE cid="1701">이름</MESSAGE>
+	<MESSAGE cid="1702">클랜</MESSAGE>
+	<MESSAGE cid="1703">레벨</MESSAGE>
+	<MESSAGE cid="1704">승률</MESSAGE>
+	<MESSAGE cid="1705">승</MESSAGE>
+	<MESSAGE cid="1706">패</MESSAGE>
+	<MESSAGE cid="1707">접속시간</MESSAGE>
+	<MESSAGE cid="1708">일</MESSAGE>
+	<MESSAGE cid="1709">시간</MESSAGE>
+	<MESSAGE cid="1710">분</MESSAGE>
+	<MESSAGE cid="1711">초</MESSAGE>
+<!-- 추가된 부분 -->
+	<MESSAGE cid="1712">경험치</MESSAGE>
+	<MESSAGE cid="1713">바운티</MESSAGE>
+	<MESSAGE cid="1714">체력</MESSAGE>
+	<MESSAGE cid="1715">방어</MESSAGE>
+	<MESSAGE cid="1716">무게</MESSAGE>
+
+<!-- 게임 중 메시지 -->
+	<MESSAGE cid="2000">$1님께서 게임에 참가하셨습니다.</MESSAGE>
+	<MESSAGE cid="2001">$1님께서 게임에서 퇴장하셨습니다.</MESSAGE>
+	<MESSAGE cid="2002">$1님께서 레벨업 하셨습니다.</MESSAGE>
+	<MESSAGE cid="2003">$1님께서 레벨다운 하셨습니다.</MESSAGE>
+	<MESSAGE cid="2004">클랜전 $1 ( $2 vs $3 )</MESSAGE>
+	<!-- 추가된 부분 -->
+	<MESSAGE cid="2005">나락으로 떨어졌습니다.</MESSAGE>
+	<MESSAGE cid="2006">당신은 자신의 폭탄으로 인하여 패배 하였습니다.</MESSAGE>
+	<MESSAGE cid="2007">당신은 스스로 패배하였습니다.</MESSAGE>
+	<MESSAGE cid="2008">$1님이 스스로 패배하였습니다.</MESSAGE>	
+	<MESSAGE cid="2009">당신은 $1님으로부터 승리하였습니다.</MESSAGE>
+	<MESSAGE cid="2010">당신은 $1님에게 패배하였습니다.</MESSAGE>
+	<MESSAGE cid="2011">$1님이 $2님으로부터 승리하였습니다.</MESSAGE>
+	<MESSAGE cid="2012">플레이하려면 Fire키를 눌러주세요!</MESSAGE>
+	<MESSAGE cid="2013">$1 초동안 기다려주세요!</MESSAGE>
+	<MESSAGE cid="2014">$1 초후에 게임에서 나갑니다</MESSAGE>
+	<!-- 추가부분 11. 15. -->
+	<MESSAGE cid="2015">귓속말($1) : $2</MESSAGE>
+	<MESSAGE cid="2016">아이템을 가져왔습니다.</MESSAGE>
+	<MESSAGE cid="2017">아이템을 가져올 수 없습니다.</MESSAGE>
+	<MESSAGE cid="2018">구입하였습니다.</MESSAGE>
+	<MESSAGE cid="2019">구입할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="2020">판매하였습니다.</MESSAGE>
+	<MESSAGE cid="2021">선택할 수 있는 캐릭터가 없습니다. 먼저 캐릭터를 생성해 주시기 바랍니다.</MESSAGE>
+	<MESSAGE cid="2022">판매할 수 없습니다.</MESSAGE>
+	<MESSAGE cid="2023">$1초 후에 다음 라운드로 이동합니다.</MESSAGE>
+	<MESSAGE cid="2024">퀘스트 팀에서 $1를 획득하였습니다.</MESSAGE>
+	<MESSAGE cid="2025">$1 $2개 획득</MESSAGE>
+	<MESSAGE cid="2026">포탈이 열렸습니다.</MESSAGE>
+
+	<!-- 추가부분 11. 15. -->
+	<MESSAGE cid="3000">관리자 : $1</MESSAGE>
+				
+	
+<!-- 메뉴 -->
+	<MESSAGE cid="8000">메뉴없음</MESSAGE>
+
+	<MESSAGE cid="8001">친구추가</MESSAGE>
+	<MESSAGE cid="8002">친구제거</MESSAGE>
+	<MESSAGE cid="8003">위치확인</MESSAGE>
+	<MESSAGE cid="8004">따라가기</MESSAGE>
+	<MESSAGE cid="8005">귓말</MESSAGE>
+	<MESSAGE cid="8006">추방</MESSAGE>
+	<MESSAGE cid="8007">클랜가입권유</MESSAGE>
+
+	<MESSAGE cid="8008">클랜마스터위임</MESSAGE>
+	<MESSAGE cid="8009">운영자로 변경</MESSAGE>
+	<MESSAGE cid="8010">클랜원으로 변경</MESSAGE>
+	<MESSAGE cid="8011">클랜에서 방출</MESSAGE>
+	<MESSAGE cid="8012">클랜탈퇴</MESSAGE>
+
+	<MESSAGE cid="8013">중앙은행으로 보내기</MESSAGE>
+
+	<MESSAGE cid="8014">확인</MESSAGE>
+	<MESSAGE cid="8015">취소</MESSAGE>
+	<MESSAGE cid="8016">예</MESSAGE>
+	<MESSAGE cid="8017">아니오</MESSAGE>
+	<MESSAGE cid="8018">메세지</MESSAGE>
+
+
+<!-- 용어 -->
+	<MESSAGE cid="9000"></MESSAGE>
+	<MESSAGE cid="9001">클랜마스터</MESSAGE>
+	<MESSAGE cid="9002">클랜운영자</MESSAGE>
+	<MESSAGE cid="9003">클랜원</MESSAGE>
+	
+	<MESSAGE cid="9004">운영자</MESSAGE>
+	<MESSAGE cid="9005">개발자</MESSAGE>
+	<MESSAGE cid="9006">명령어</MESSAGE>
+	<MESSAGE cid="9007">도움말</MESSAGE>
+
+	<MESSAGE cid="9100">남성</MESSAGE>
+	<MESSAGE cid="9101">여성</MESSAGE>
+	<MESSAGE cid="9102">남</MESSAGE>
+	<MESSAGE cid="9103">여</MESSAGE>
+	
+	<MESSAGE cid="9200">로비</MESSAGE>
+	<MESSAGE cid="9201">스테이지</MESSAGE>
+	<MESSAGE cid="9202">상점</MESSAGE>
+	<MESSAGE cid="9203">장비</MESSAGE>
+
+	<MESSAGE cid="9302">착용성별 : 남성용</MESSAGE>
+	<MESSAGE cid="9349">착용성별 : 여성용</MESSAGE>
+	<MESSAGE cid="9303">제한레벨</MESSAGE>
+	<MESSAGE cid="9304">무게</MESSAGE>
+	<MESSAGE cid="9305">불속성</MESSAGE>
+	<MESSAGE cid="9306">얼음속성</MESSAGE>
+	<MESSAGE cid="9307">독속성</MESSAGE>
+	<MESSAGE cid="9308">번개속성</MESSAGE>
+	<MESSAGE cid="9309">지속시간</MESSAGE>
+	<MESSAGE cid="9310">탄수/탄창</MESSAGE>
+	<MESSAGE cid="9311">공격력</MESSAGE>
+	<MESSAGE cid="9312">딜레이</MESSAGE>
+	<MESSAGE cid="9313">최대무게</MESSAGE>
+	<MESSAGE cid="9314">이동속도</MESSAGE>
+	<MESSAGE cid="9315">점프 불가</MESSAGE>
+	<MESSAGE cid="9316">대쉬 불가</MESSAGE>
+	<MESSAGE cid="9317">벽타기 불가</MESSAGE>
+	<MESSAGE cid="9238">데미지</MESSAGE>
+	<MESSAGE cid="9319">퀘스트</MESSAGE>
+	<MESSAGE cid="9320">아이템</MESSAGE>
+	<MESSAGE cid="9321">희생</MESSAGE>
+	<MESSAGE cid="9322">참가 인원</MESSAGE>
+	<MESSAGE cid="9323">청팀</MESSAGE>
+	<MESSAGE cid="9324">홍팀</MESSAGE>
+	<MESSAGE cid="9325">현재 수량</MESSAGE>
+	<MESSAGE cid="9326">상대팀 찾는 중</MESSAGE>
+	<MESSAGE cid="9327">획득 아이템 수</MESSAGE>
+	<MESSAGE cid="9328">남은 NPC 수</MESSAGE>
+	<MESSAGE cid="9329">진행도</MESSAGE>
+	<MESSAGE cid="9330">남은 시간</MESSAGE>
+	<MESSAGE cid="9331">★</MESSAGE>
+	
+	<MESSAGE cid="9332">수집률</MESSAGE>
+	<MESSAGE cid="9333">등급</MESSAGE>
+	<MESSAGE cid="9334">Regular</MESSAGE>
+	<MESSAGE cid="9335">Legendary</MESSAGE>
+	<MESSAGE cid="9336">Boss</MESSAGE>
+	<MESSAGE cid="9337">Elite</MESSAGE>
+	<MESSAGE cid="9338">Veteran</MESSAGE>
+	<MESSAGE cid="9339">매우 강함</MESSAGE>
+	<MESSAGE cid="9340">강함</MESSAGE>
+	<MESSAGE cid="9341">보통</MESSAGE>
+	<MESSAGE cid="9342">약함</MESSAGE>
+	<MESSAGE cid="9343">매우 약함</MESSAGE>
+	
+	<MESSAGE cid="9344">무한</MESSAGE>
+	<MESSAGE cid="9345">없음</MESSAGE>
+	<MESSAGE cid="9346">레벨차</MESSAGE>
+	<MESSAGE cid="9347">허용</MESSAGE>
+	<MESSAGE cid="9348">금지</MESSAGE>
+
+	<MESSAGE cid="100100">상대팀찾는중$1</MESSAGE>
+	<MESSAGE cid="100200">'$1' 에 대한 투표가 시작되었습니다.</MESSAGE>
+
+	<MESSAGE cid="100300">사용할수 없는 단어 '$1'가 있습니다.</MESSAGE>
+
+
+	<!-- 매치 타입 -->
+	<MESSAGE cid="9350">Death Match(개인)</MESSAGE>
+	<MESSAGE cid="9351">Death Match(단체)</MESSAGE>
+	<MESSAGE cid="9352">Gladiator(개인)</MESSAGE>
+	<MESSAGE cid="9353">Gladiator(단체)</MESSAGE>
+	<MESSAGE cid="9354">암살전</MESSAGE>
+	<MESSAGE cid="9355">트레이닝</MESSAGE>
+	<MESSAGE cid="9356">Classic(개인)</MESSAGE>
+	<MESSAGE cid="9357">Classic(단체)</MESSAGE>
+	<MESSAGE cid="9358">서바이벌</MESSAGE>
+	<MESSAGE cid="9359">퀘스트</MESSAGE>
+
+
+<!--
+	<MESSAGE cid=""></MESSAGE>
+-->
+
+<!-- 경고 -->
+	<MESSAGE cid="20000">해킹시도가 검출되었습니다. 건즈운영팀은 회원님이 동의하신 약관에 의거해 해킹을 시도하는 유저에 대해 지속적으로 감시및 정보수집을 하고 있으며, 불법적인 행위로 인한 민,형사상의 책임은 전적으로 본인에게 있음을 알려드립니다.</MESSAGE>
+	<MESSAGE cid="20001">기간이 만료되었습니다.</MESSAGE>
+	<MESSAGE cid="20002">장비 아이콘을 끌어 놓음으로써 장비를 장착하거나 해제할 수 있습니다. 바운티 아이템은 중앙은행에 보낼 수 없습니다.</MESSAGE>
+</XML>
